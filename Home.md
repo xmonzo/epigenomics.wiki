@@ -1,3 +1,5 @@
+# EPIGENOMICS UVIC
+###### Author: Xavier Monzonís
 # 4. EN‐TEx ATAC‐seq data: downstream analyses
 
 First of all, run the docker image:
